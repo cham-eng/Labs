@@ -1,0 +1,55 @@
+#include <iostream>
+#include <string>
+
+using namespace std;
+
+  GNU nano 7.2                        quote.cpp *                               
+#include <iostream>
+#include <string>
+
+using namespace std;
+
+int main() {
+
+        string name;
+        double length = 0;
+        double height = 8.0;
+        double area = 0;
+        connst double pricePSF = 2.5;
+
+        cout << "What is the total length (ft)  of the room? \n";
+        cin >> length;
+        cout << "What is the height of the room? standardized 8ft;
+        cin >> height;
+        
+int main() {
+
+	string name;
+	double length = 0;
+	double height = 8.0;
+	double area = 0;
+	connst double pricePSF = 2.5;
+
+	cout << "What is the total length (ft)  of the room? \n";
+	cin >> length;
+	cout << "What is the height of the room? standardized 8ft;
+	cin >> height;
+	
+
+
+
+  return 0;
+}
+#include <iostream>
+#include <string>
+
+using namespace std;
+
+int main() {
+
+        string name;
+        double length = 0;
+        double height = 8.0;
+        double area = 0;
+        connst double pricePSF = 2.5;
+
